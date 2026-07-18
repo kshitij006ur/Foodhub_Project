@@ -1,0 +1,294 @@
+/* ==========================================
+                CHECKOUT HEADER
+========================================== */
+
+.checkout-header{
+
+    width:100%;
+    padding:70px 8%;
+    background:linear-gradient(135deg,#ff5200,#ff7a32);
+    color:#fff;
+    text-align:center;
+
+}
+
+.checkout-header h1{
+
+    font-size:50px;
+    margin-bottom:15px;
+
+}
+
+.checkout-header p{
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+                CHECKOUT SECTION
+========================================== */
+
+.checkout-section{
+
+    padding:70px 8%;
+    background:#f8f8f8;
+
+}
+
+.checkout-container{
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+
+}
+
+/* ==========================================
+                FORM
+========================================== */
+
+.checkout-form{
+
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.checkout-form h2{
+
+    margin-bottom:30px;
+
+}
+
+.checkout-form form{
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select{
+
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    font-family:inherit;
+    transition:.3s;
+
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus,
+.checkout-form select:focus{
+
+    border-color:#ff5200;
+
+}
+
+.checkout-form textarea{
+
+    resize:none;
+
+}
+
+/* ==========================================
+            ORDER SUMMARY
+========================================== */
+
+.checkout-summary{
+
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    height:fit-content;
+    position:sticky;
+    top:100px;
+
+}
+
+.checkout-summary h2{
+
+    margin-bottom:25px;
+
+}
+
+.order-item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+    padding-bottom:15px;
+    border-bottom:1px solid #eee;
+
+}
+
+.order-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.order-name{
+
+    font-weight:600;
+
+}
+
+.order-price{
+
+    color:#ff5200;
+    font-weight:700;
+
+}
+
+.summary-row{
+
+    display:flex;
+    justify-content:space-between;
+    margin:18px 0;
+    font-size:17px;
+
+}
+
+.summary-row.total{
+
+    font-size:22px;
+    color:#ff5200;
+    font-weight:700;
+
+}
+
+.checkout-summary hr{
+
+    margin:20px 0;
+
+}
+
+.checkout-summary .btn{
+
+    width:100%;
+    margin-top:20px;
+
+}
+
+/* ==========================================
+                DARK MODE
+========================================== */
+
+body.dark .checkout-section{
+
+    background:#111;
+
+}
+
+body.dark .checkout-form,
+body.dark .checkout-summary{
+
+    background:#1f1f1f;
+
+}
+
+body.dark .checkout-form h2,
+body.dark .checkout-summary h2{
+
+    color:#fff;
+
+}
+
+body.dark .checkout-form input,
+body.dark .checkout-form textarea,
+body.dark .checkout-form select{
+
+    background:#2a2a2a;
+    color:#fff;
+    border:1px solid #444;
+
+}
+
+body.dark .summary-row{
+
+    color:#fff;
+
+}
+
+body.dark .order-item{
+
+    border-bottom:1px solid #333;
+
+}
+
+body.dark .checkout-header{
+
+    background:linear-gradient(135deg,#ff5200,#d84315);
+
+}
+
+/* ==========================================
+                RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+    .checkout-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .checkout-header{
+
+        padding:50px 20px;
+
+    }
+
+    .checkout-header h1{
+
+        font-size:36px;
+
+    }
+
+    .checkout-summary{
+
+        position:static;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .checkout-form,
+    .checkout-summary{
+
+        padding:20px;
+
+    }
+
+    .summary-row{
+
+        font-size:15px;
+
+    }
+
+    .summary-row.total{
+
+        font-size:18px;
+
+    }
+
+}

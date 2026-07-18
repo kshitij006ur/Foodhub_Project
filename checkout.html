@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | FoodHub</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="css/style.css?v=3">
+
+    <link rel="stylesheet"
+        href="css/navbar.css">
+
+    <link rel="stylesheet"
+        href="css/checkout.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-burger"></i>
+
+            <h2>FoodHub</h2>
+
+        </div>
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                placeholder="Search Food">
+
+        </div>
+
+        <ul>
+
+            <li>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="restaurants.html">
+
+                    Restaurants
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="orders.html">
+
+                    Orders
+
+                </a>
+
+            </li>
+
+        </ul>
+
+        <div class="nav-right">
+
+            <button id="theme-btn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <a
+                href="cart.html"
+                class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">
+
+                    0
+
+                </span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= HEADER ================= -->
+
+    <section class="checkout-header">
+
+        <h1>
+
+            Checkout
+
+        </h1>
+
+        <p>
+
+            Complete your order
+
+        </p>
+
+    </section>
+
+    <!-- ================= CHECKOUT ================= -->
+
+    <section class="checkout-section">
+
+        <div class="checkout-container">
+
+            <!-- LEFT -->
+
+            <div class="checkout-form">
+
+                <h2>
+
+                    Delivery Details
+
+                </h2>
+
+                <form id="checkoutForm">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Full Name"
+                        required>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Email"
+                        required>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Phone Number"
+                        required>
+
+                    <textarea
+                        id="address"
+                        rows="5"
+                        placeholder="Delivery Address"
+                        required></textarea>
+
+                    <select id="payment">
+
+                        <option>
+
+                            Cash on Delivery
+
+                        </option>
+
+                        <option>
+
+                            UPI
+
+                        </option>
+
+                        <option>
+
+                            Credit Card
+
+                        </option>
+
+                        <option>
+
+                            Debit Card
+
+                        </option>
+
+                    </select>
+
+                </form>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="checkout-summary">
+
+                <h2>
+
+                    Order Summary
+
+                </h2>
+
+                <div id="orderItems">
+
+                </div>
+
+                <hr>
+
+                <div class="summary-row">
+
+                    <span>
+
+                        Item Total
+
+                    </span>
+
+                    <span id="subtotal">
+
+                        ₹0
+
+                    </span>
+
+                </div>
+
+                <div class="summary-row">
+
+                    <span>
+
+                        Delivery Fee
+
+                    </span>
+
+                    <span>
+
+                        ₹40
+
+                    </span>
+
+                </div>
+
+                <div class="summary-row">
+
+                    <span>
+
+                        GST
+
+                    </span>
+
+                    <span id="gst">
+
+                        ₹0
+
+                    </span>
+
+                </div>
+
+                <hr>
+
+                <div class="summary-row total">
+
+                    <span>
+
+                        Grand Total
+
+                    </span>
+
+                    <span id="grandTotal">
+
+                        ₹0
+
+                    </span>
+
+                </div>
+
+                <button
+                    id="placeOrderBtn"
+                    class="btn">
+
+                    Place Order
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-col">
+
+                <h2>
+
+                    🍔 FoodHub
+
+                </h2>
+
+                <p>
+
+                    Delicious food delivered to your doorstep.
+
+                </p>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+                <a href="restaurants.html">
+
+                    Restaurants
+
+                </a>
+
+                <a href="orders.html">
+
+                    Orders
+
+                </a>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Contact
+
+                </h3>
+
+                <p>
+
+                    support@foodhub.com
+
+                </p>
+
+                <p>
+
+                    +91 9876543210
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+
+            © 2026 FoodHub. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="js/storage.js?v=3"></script>
+
+    <script src="js/checkout.js?v=3"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,602 @@
+[
+    {
+        "id": 1,
+        "restaurantId": 1,
+        "name": "Margherita Pizza",
+        "description": "Classic cheese pizza with mozzarella and basil.",
+        "price": 299,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_pizza_1784194424657.png"
+    },
+    {
+        "id": 2,
+        "restaurantId": 1,
+        "name": "Farmhouse Pizza",
+        "description": "Loaded with fresh vegetables and mozzarella cheese.",
+        "price": 399,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/pizza_1_1784202964146.png"
+    },
+    {
+        "id": 3,
+        "restaurantId": 1,
+        "name": "Veggie Supreme",
+        "description": "Fresh capsicum, onion, corn and olives.",
+        "price": 449,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 4,
+        "restaurantId": 2,
+        "name": "Cheese Burger",
+        "description": "Grilled burger with cheddar cheese.",
+        "price": 199,
+        "rating": 4.7,
+        "veg": false,
+        "image": "assets/images/restaurant_burger_1784194434400.png"
+    },
+    {
+        "id": 5,
+        "restaurantId": 2,
+        "name": "Chicken Burger",
+        "description": "Juicy chicken patty with lettuce and mayo.",
+        "price": 249,
+        "rating": 4.8,
+        "veg": false,
+        "image": "assets/images/burger_1_1784202984650.png"
+    },
+    {
+        "id": 6,
+        "restaurantId": 2,
+        "name": "Veg Burger",
+        "description": "Crispy veg patty with fresh vegetables.",
+        "price": 179,
+        "rating": 4.5,
+        "veg": true,
+        "image": "assets/images/restaurant_burger_1784194434400.png"
+    },
+    {
+        "id": 7,
+        "restaurantId": 3,
+        "name": "Paneer Butter Masala",
+        "description": "Creamy paneer curry served with naan.",
+        "price": 349,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/indian_1_1784202994384.png"
+    },
+    {
+        "id": 8,
+        "restaurantId": 3,
+        "name": "Dal Makhani",
+        "description": "Slow-cooked black lentils in butter.",
+        "price": 279,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/indian_2_1784203023391.png"
+    },
+    {
+        "id": 9,
+        "restaurantId": 3,
+        "name": "Butter Naan",
+        "description": "Soft butter naan baked in tandoor.",
+        "price": 69,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 10,
+        "restaurantId": 4,
+        "name": "Veg Hakka Noodles",
+        "description": "Classic Indo-Chinese noodles.",
+        "price": 229,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_chinese_1784194460615.png"
+    },
+    {
+        "id": 11,
+        "restaurantId": 4,
+        "name": "Chicken Fried Rice",
+        "description": "Fried rice with chicken and vegetables.",
+        "price": 269,
+        "rating": 4.8,
+        "veg": false,
+        "image": "assets/images/chinese_1_1784203004670.png"
+    },
+    {
+        "id": 12,
+        "restaurantId": 4,
+        "name": "Spring Rolls",
+        "description": "Crispy vegetable spring rolls.",
+        "price": 189,
+        "rating": 4.6,
+        "veg": true,
+        "image": "assets/images/burger_1_1784202984650.png"
+    },
+    {
+        "id": 13,
+        "restaurantId": 5,
+        "name": "Cappuccino",
+        "description": "Freshly brewed cappuccino with rich milk foam.",
+        "price": 189,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_dessert_1784194470224.png"
+    },
+    {
+        "id": 14,
+        "restaurantId": 5,
+        "name": "Cold Coffee",
+        "description": "Chilled coffee blended with vanilla ice cream.",
+        "price": 199,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/dessert_1_1784203013748.png"
+    },
+    {
+        "id": 15,
+        "restaurantId": 5,
+        "name": "Chocolate Brownie",
+        "description": "Warm chocolate brownie served with ice cream.",
+        "price": 229,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/restaurant_dessert_1784194470224.png"
+    },
+    {
+        "id": 16,
+        "restaurantId": 6,
+        "name": "Chocolate Sundae",
+        "description": "Classic chocolate sundae topped with nuts.",
+        "price": 169,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/indian_1_1784202994384.png"
+    },
+    {
+        "id": 17,
+        "restaurantId": 6,
+        "name": "Red Velvet Cake",
+        "description": "Soft and creamy red velvet pastry.",
+        "price": 199,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/dessert_1_1784203013748.png"
+    },
+    {
+        "id": 18,
+        "restaurantId": 6,
+        "name": "Belgian Waffle",
+        "description": "Fresh waffle served with maple syrup.",
+        "price": 249,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_dessert_1784194470224.png"
+    },
+    {
+        "id": 19,
+        "restaurantId": 7,
+        "name": "Chicken Tikka",
+        "description": "Juicy tandoori chicken tikka served hot.",
+        "price": 349,
+        "rating": 4.9,
+        "veg": false,
+        "image": "assets/images/indian_2_1784203023391.png"
+    },
+    {
+        "id": 20,
+        "restaurantId": 7,
+        "name": "Paneer Tikka",
+        "description": "Smoky grilled paneer cubes with spices.",
+        "price": 299,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 21,
+        "restaurantId": 7,
+        "name": "Butter Chicken",
+        "description": "Rich creamy butter chicken curry.",
+        "price": 429,
+        "rating": 4.9,
+        "veg": false,
+        "image": "assets/images/indian_1_1784202994384.png"
+    },
+    {
+        "id": 22,
+        "restaurantId": 8,
+        "name": "Chicken Roll",
+        "description": "Soft paratha stuffed with spicy chicken.",
+        "price": 179,
+        "rating": 4.7,
+        "veg": false,
+        "image": "assets/images/restaurant_burger_1784194434400.png"
+    },
+    {
+        "id": 23,
+        "restaurantId": 8,
+        "name": "Paneer Roll",
+        "description": "Paneer wrapped in buttery paratha.",
+        "price": 169,
+        "rating": 4.6,
+        "veg": true,
+        "image": "assets/images/burger_1_1784202984650.png"
+    },
+    {
+        "id": 24,
+        "restaurantId": 8,
+        "name": "Double Egg Roll",
+        "description": "Double egg roll with onions and sauces.",
+        "price": 149,
+        "rating": 4.5,
+        "veg": false,
+        "image": "assets/images/restaurant_burger_1784194434400.png"
+    },
+    {
+        "id": 25,
+        "restaurantId": 9,
+        "name": "Greek Salad",
+        "description": "Fresh lettuce, olives, feta cheese and vegetables.",
+        "price": 249,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 26,
+        "restaurantId": 9,
+        "name": "Protein Bowl",
+        "description": "Grilled chicken, brown rice and fresh vegetables.",
+        "price": 349,
+        "rating": 4.9,
+        "veg": false,
+        "image": "assets/images/salad_1_1784203033033.png"
+    },
+    {
+        "id": 27,
+        "restaurantId": 9,
+        "name": "Veg Power Bowl",
+        "description": "Quinoa, broccoli, corn and roasted vegetables.",
+        "price": 299,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 28,
+        "restaurantId": 10,
+        "name": "Masala Dosa",
+        "description": "Crispy dosa served with potato masala.",
+        "price": 169,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/indian_2_1784203023391.png"
+    },
+    {
+        "id": 29,
+        "restaurantId": 10,
+        "name": "Idli Sambar",
+        "description": "Soft idlis served with hot sambar and chutney.",
+        "price": 129,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 30,
+        "restaurantId": 10,
+        "name": "Medu Vada",
+        "description": "Crispy vada served with coconut chutney.",
+        "price": 149,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/indian_1_1784202994384.png"
+    },
+    {
+        "id": 31,
+        "restaurantId": 11,
+        "name": "Chicken Momos",
+        "description": "Steamed chicken momos served with spicy chutney.",
+        "price": 199,
+        "rating": 4.8,
+        "veg": false,
+        "image": "assets/images/restaurant_chinese_1784194460615.png"
+    },
+    {
+        "id": 32,
+        "restaurantId": 11,
+        "name": "Veg Momos",
+        "description": "Steamed vegetable momos with garlic sauce.",
+        "price": 169,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/chinese_1_1784203004670.png"
+    },
+    {
+        "id": 33,
+        "restaurantId": 11,
+        "name": "Fried Momos",
+        "description": "Golden fried momos with schezwan dip.",
+        "price": 219,
+        "rating": 4.8,
+        "veg": false,
+        "image": "assets/images/restaurant_chinese_1784194460615.png"
+    },
+    {
+        "id": 34,
+        "restaurantId": 12,
+        "name": "Chocolate Shake",
+        "description": "Rich chocolate milkshake topped with whipped cream.",
+        "price": 179,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/dessert_1_1784203013748.png"
+    },
+    {
+        "id": 35,
+        "restaurantId": 12,
+        "name": "Strawberry Shake",
+        "description": "Fresh strawberry milkshake with ice cream.",
+        "price": 169,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_dessert_1784194470224.png"
+    },
+    {
+        "id": 36,
+        "restaurantId": 12,
+        "name": "Oreo Shake",
+        "description": "Creamy Oreo milkshake topped with cookie crumbs.",
+        "price": 199,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/dessert_1_1784203013748.png"
+    },
+    {
+        "id": 37,
+        "restaurantId": 1,
+        "name": "Cheese Burst Pizza",
+        "description": "Loaded with molten cheese and herbs.",
+        "price": 499,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/pizza_2_1784202975315.png"
+    },
+    {
+        "id": 38,
+        "restaurantId": 1,
+        "name": "Garlic Bread",
+        "description": "Freshly baked garlic bread with cheese.",
+        "price": 149,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_pizza_1784194424657.png"
+    },
+    {
+        "id": 39,
+        "restaurantId": 2,
+        "name": "Double Cheese Burger",
+        "description": "Double patty burger with extra cheese.",
+        "price": 299,
+        "rating": 4.8,
+        "veg": false,
+        "image": "assets/images/burger_1_1784202984650.png"
+    },
+    {
+        "id": 40,
+        "restaurantId": 2,
+        "name": "French Fries",
+        "description": "Crispy golden fries with seasoning.",
+        "price": 129,
+        "rating": 4.6,
+        "veg": true,
+        "image": "assets/images/restaurant_burger_1784194434400.png"
+    },
+    {
+        "id": 41,
+        "restaurantId": 3,
+        "name": "Jeera Rice",
+        "description": "Basmati rice tempered with cumin.",
+        "price": 169,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/chinese_1_1784203004670.png"
+    },
+    {
+        "id": 42,
+        "restaurantId": 3,
+        "name": "Shahi Paneer",
+        "description": "Paneer cooked in rich creamy gravy.",
+        "price": 369,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/indian_2_1784203023391.png"
+    },
+    {
+        "id": 43,
+        "restaurantId": 4,
+        "name": "Schezwan Noodles",
+        "description": "Spicy noodles tossed with vegetables.",
+        "price": 249,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_chinese_1784194460615.png"
+    },
+    {
+        "id": 44,
+        "restaurantId": 4,
+        "name": "Manchurian",
+        "description": "Veg Manchurian in spicy gravy.",
+        "price": 239,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/chinese_1_1784203004670.png"
+    },
+    {
+        "id": 45,
+        "restaurantId": 5,
+        "name": "Mocha Latte",
+        "description": "Creamy mocha coffee with chocolate.",
+        "price": 219,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_dessert_1784194470224.png"
+    },
+    {
+        "id": 46,
+        "restaurantId": 5,
+        "name": "Blueberry Muffin",
+        "description": "Freshly baked blueberry muffin.",
+        "price": 149,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/dessert_1_1784203013748.png"
+    },
+    {
+        "id": 47,
+        "restaurantId": 6,
+        "name": "Vanilla Ice Cream",
+        "description": "Creamy vanilla ice cream with chocolate syrup.",
+        "price": 129,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_dessert_1784194470224.png"
+    },
+    {
+        "id": 48,
+        "restaurantId": 6,
+        "name": "Chocolate Pastry",
+        "description": "Soft chocolate pastry with rich cream.",
+        "price": 179,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/dessert_1_1784203013748.png"
+    },
+    {
+        "id": 49,
+        "restaurantId": 7,
+        "name": "Tandoori Roti",
+        "description": "Fresh tandoori roti served hot.",
+        "price": 35,
+        "rating": 4.6,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 50,
+        "restaurantId": 7,
+        "name": "Chicken Biryani",
+        "description": "Hyderabadi chicken biryani with raita.",
+        "price": 399,
+        "rating": 4.9,
+        "veg": false,
+        "image": "assets/images/indian_1_1784202994384.png"
+    },
+    {
+        "id": 51,
+        "restaurantId": 8,
+        "name": "Chicken Shawarma Roll",
+        "description": "Arabic style shawarma wrapped in soft bread.",
+        "price": 229,
+        "rating": 4.8,
+        "veg": false,
+        "image": "assets/images/burger_1_1784202984650.png"
+    },
+    {
+        "id": 52,
+        "restaurantId": 8,
+        "name": "Veg Cheese Roll",
+        "description": "Loaded with vegetables and cheese.",
+        "price": 189,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_burger_1784194434400.png"
+    },
+    {
+        "id": 53,
+        "restaurantId": 9,
+        "name": "Caesar Salad",
+        "description": "Fresh lettuce tossed with parmesan and croutons.",
+        "price": 269,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/salad_1_1784203033033.png"
+    },
+    {
+        "id": 54,
+        "restaurantId": 9,
+        "name": "Grilled Chicken Salad",
+        "description": "Healthy grilled chicken with fresh vegetables.",
+        "price": 379,
+        "rating": 4.9,
+        "veg": false,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 55,
+        "restaurantId": 10,
+        "name": "Plain Dosa",
+        "description": "Golden crispy dosa served with chutney and sambar.",
+        "price": 119,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/indian_2_1784203023391.png"
+    },
+    {
+        "id": 56,
+        "restaurantId": 10,
+        "name": "Rava Dosa",
+        "description": "Crispy semolina dosa with coconut chutney.",
+        "price": 179,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_indian_1784194489201.png"
+    },
+    {
+        "id": 57,
+        "restaurantId": 11,
+        "name": "Paneer Momos",
+        "description": "Soft paneer-filled momos served with spicy dip.",
+        "price": 189,
+        "rating": 4.7,
+        "veg": true,
+        "image": "assets/images/restaurant_chinese_1784194460615.png"
+    },
+    {
+        "id": 58,
+        "restaurantId": 11,
+        "name": "Cheese Momos",
+        "description": "Steamed momos stuffed with molten cheese.",
+        "price": 229,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/chinese_1_1784203004670.png"
+    },
+    {
+        "id": 59,
+        "restaurantId": 12,
+        "name": "Mango Shake",
+        "description": "Refreshing mango milkshake with ice cream.",
+        "price": 179,
+        "rating": 4.8,
+        "veg": true,
+        "image": "assets/images/restaurant_dessert_1784194470224.png"
+    },
+    {
+        "id": 60,
+        "restaurantId": 12,
+        "name": "KitKat Shake",
+        "description": "Creamy KitKat shake topped with chocolate chips.",
+        "price": 219,
+        "rating": 4.9,
+        "veg": true,
+        "image": "assets/images/dessert_1_1784203013748.png"
+    }
+]

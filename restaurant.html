@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurant | FoodHub</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/restaurant.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-burger"></i>
+
+            <h2>FoodHub</h2>
+
+        </div>
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                placeholder="Search Food">
+
+        </div>
+
+        <ul>
+
+            <li>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="restaurants.html">
+
+                    Restaurants
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="orders.html">
+
+                    Orders
+
+                </a>
+
+            </li>
+
+        </ul>
+
+        <div class="nav-right">
+
+            <button id="theme-btn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <a
+                href="cart.html"
+                class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">
+
+                    0
+
+                </span>
+
+            </a>
+
+        </div>
+
+    </nav>
+    <!-- ================= RESTAURANT HERO ================= -->
+    <section class="restaurant-banner">
+        <div class="restaurant-banner-content">
+            <img
+                id="restaurantImage"
+                src=""
+                alt="Restaurant">
+
+            <div>
+
+                <h1 id="restaurantName">
+
+                    Loading...
+
+                </h1>
+                <p id="restaurantCategory">
+                </p>
+               <div class="restaurant-details">
+                     <span id="restaurantRating"></span>
+                     <span id="restaurantTime"></span>
+                     <span id="restaurantPrice"></span>
+                     <span id="restaurantOffer"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= MENU ================= -->
+    <section class="menu-section">
+        <h2>
+            Popular Dishes
+        </h2>
+        <div class="menu-grid" id="menuGrid">
+
+        </div>
+
+    </section>
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h2>  🍔 FoodHub  </h2>
+                <p>
+                    Delicious food delivered to your doorstep.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>
+                    Quick Links
+                </h3>
+                <a href="index.html">
+                    Home
+                </a>
+                <a href="restaurants.html">
+                    Restaurants
+                </a>
+                <a href="cart.html">
+                    Cart
+                </a>
+                <a href="orders.html">
+                    Orders
+                </a>
+            </div>
+            <div class="footer-col">
+                <h3>
+                    Contact
+                </h3>
+                <p>
+                    support@foodhub.com
+                </p>
+                <p>
+                    +91 9876543210
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">
+            © 2026 FoodHub. All Rights Reserved.
+        </p>
+    </footer>
+    <script src="js/storage.js?v=3"></script>
+    <script src="js/restaurant.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+body{font-family:Arial,sans-serif;margin:0;background:#f7f7f7}nav{display:flex;gap:20px;padding:16px;background:#ff5200;color:#fff}nav a{color:#fff;text-decoration:none}.hero{padding:80px;text-align:center;background:#fff}.btn{background:#ff5200;color:#fff;padding:10px 18px;text-decoration:none;border-radius:6px}#restaurants{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px}.card{background:#fff;padding:15px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.1)}button{background:#ff5200;color:#fff;border:none;padding:8px 12px;border-radius:5px;cursor:pointer}/* FoodHub Global Styles */
+:root{
+--primary:#ff5200;
+--primary-dark:#e64a00;
+--bg:#f8f8f8;
+--white:#fff;
+--text:#222;
+--muted:#666;
+--border:#e6e6e6;
+--shadow:0 10px 30px rgba(0,0,0,.08);
+--radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+body.dark{--bg:#121212;--white:#1d1d1d;--text:#f5f5f5;--muted:#bbb;--border:#2b2b2b}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{border:none;cursor:pointer;font-family:inherit;transition:.3s}
+.container{width:min(1200px,92%);margin:auto}
+section{padding:70px 0}
+h1,h2,h3{font-weight:700}
+h2{text-align:center;margin-bottom:40px;font-size:2rem}
+.btn{display:inline-block;padding:14px 28px;background:var(--primary);color:#fff;border-radius:10px;font-weight:600;transition:.3s}
+.btn:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.card{background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.badge{display:inline-block;padding:6px 12px;background:#ffe5d8;color:var(--primary);border-radius:999px;font-size:.8rem;font-weight:600}
+footer{background:#111;color:#fff;text-align:center;padding:30px;margin-top:60px}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-thumb{background:var(--primary);border-radius:20px}
+@media(max-width:768px){section{padding:50px 0}h2{font-size:1.7rem}}
+
+/* ==========================================
+            TOAST NOTIFICATION
+========================================== */
+.toast-notification {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: #222;
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 9999;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+.toast-notification.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}

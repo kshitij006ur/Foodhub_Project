@@ -1,0 +1,326 @@
+/* ==========================================
+                ORDERS HEADER
+========================================== */
+
+.orders-header{
+
+    width:100%;
+    padding:70px 8%;
+    background:linear-gradient(135deg,#ff5200,#ff7a32);
+    color:#fff;
+    text-align:center;
+
+}
+
+.orders-header h1{
+
+    font-size:50px;
+    margin-bottom:15px;
+
+}
+
+.orders-header p{
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+                ORDERS SECTION
+========================================== */
+
+.orders-section{
+
+    padding:70px 8%;
+    background:#f8f8f8;
+
+}
+
+#ordersContainer{
+
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+
+}
+
+/* ==========================================
+                ORDER CARD
+========================================== */
+
+.order-card{
+
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.order-top{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+    gap:15px;
+
+}
+
+.order-id{
+
+    color:#ff5200;
+    font-weight:700;
+    font-size:18px;
+
+}
+
+.order-date{
+
+    color:#666;
+    font-size:15px;
+
+}
+
+.order-status{
+
+    background:#27ae60;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+
+}
+
+/* ==========================================
+                CUSTOMER
+========================================== */
+
+.customer-info{
+
+    margin-bottom:25px;
+
+}
+
+.customer-info h3{
+
+    margin-bottom:15px;
+
+}
+
+.customer-info p{
+
+    color:#666;
+    margin-bottom:8px;
+
+}
+
+/* ==========================================
+                ORDER ITEMS
+========================================== */
+
+.order-items{
+
+    margin:25px 0;
+
+}
+
+.order-item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+    border-bottom:1px solid #eee;
+
+}
+
+.order-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.item-name{
+
+    font-weight:600;
+
+}
+
+.item-qty{
+
+    color:#666;
+
+}
+
+.item-price{
+
+    color:#ff5200;
+    font-weight:700;
+
+}
+
+/* ==========================================
+                TOTAL
+========================================== */
+
+.order-total{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:25px;
+    font-size:22px;
+    font-weight:700;
+    color:#ff5200;
+
+}
+
+/* ==========================================
+                EMPTY ORDERS
+========================================== */
+
+.empty-orders{
+
+    text-align:center;
+    padding:120px 20px;
+
+}
+
+.empty-orders i{
+
+    font-size:90px;
+    color:#ff5200;
+    margin-bottom:20px;
+
+}
+
+.empty-orders h2{
+
+    margin-bottom:15px;
+
+}
+
+.empty-orders p{
+
+    color:#666;
+    margin-bottom:30px;
+
+}
+
+/* ==========================================
+                DARK MODE
+========================================== */
+
+body.dark .orders-section{
+
+    background:#111;
+
+}
+
+body.dark .order-card{
+
+    background:#1f1f1f;
+
+}
+
+body.dark .customer-info h3{
+
+    color:#fff;
+
+}
+
+body.dark .customer-info p{
+
+    color:#ccc;
+
+}
+
+body.dark .order-item{
+
+    border-bottom:1px solid #333;
+
+}
+
+body.dark .item-name{
+
+    color:#fff;
+
+}
+
+body.dark .item-qty{
+
+    color:#ccc;
+
+}
+
+body.dark .orders-header{
+
+    background:linear-gradient(135deg,#ff5200,#d84315);
+
+}
+
+/* ==========================================
+                RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .orders-header{
+
+        padding:50px 20px;
+
+    }
+
+    .orders-header h1{
+
+        font-size:36px;
+
+    }
+
+    .order-top{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    .order-item{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+
+    }
+
+    .order-total{
+
+        font-size:18px;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    .order-card{
+
+        padding:20px;
+
+    }
+
+    .customer-info p{
+
+        font-size:14px;
+
+    }
+
+    .order-total{
+
+        font-size:16px;
+
+    }
+
+}

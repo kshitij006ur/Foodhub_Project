@@ -1,0 +1,194 @@
+/* ==========================
+   FoodHub Navbar Styles
+   ========================== */
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:var(--white);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:16px 6%;
+    box-shadow:0 4px 20px rgba(0,0,0,.08);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo i{
+    color:var(--primary);
+    font-size:1.8rem;
+}
+
+.logo h2{
+    margin:0;
+    font-size:1.7rem;
+    color:var(--primary);
+}
+
+nav ul{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+nav ul li a{
+    color:var(--text);
+    font-weight:500;
+    position:relative;
+    transition:.3s;
+}
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:3px;
+    background:var(--primary);
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:var(--primary);
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.search-box{
+    display:flex;
+    align-items:center;
+    background:#f3f3f3;
+    padding:10px 14px;
+    border-radius:999px;
+    min-width:260px;
+}
+
+.search-box input{
+    border:none;
+    outline:none;
+    background:transparent;
+    width:100%;
+    font-size:.95rem;
+    color:var(--text);
+}
+
+.search-box i{
+    color:#888;
+    margin-right:8px;
+}
+
+#theme-btn{
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    background:var(--primary);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1rem;
+}
+
+#theme-btn:hover{
+    background:var(--primary-dark);
+    transform:rotate(20deg);
+}
+
+.cart-btn{
+    position:relative;
+    font-size:1.4rem;
+    color:var(--text);
+}
+
+#cart-count{
+    position:absolute;
+    top:-10px;
+    right:-12px;
+    width:22px;
+    height:22px;
+    background:var(--primary);
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:.75rem;
+    font-weight:600;
+}
+
+.hamburger{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+}
+
+.hamburger span{
+    width:28px;
+    height:3px;
+    background:var(--text);
+    border-radius:10px;
+}
+
+@media(max-width:992px){
+    .search-box{
+        display:none;
+    }
+
+    nav ul{
+        gap:18px;
+    }
+}
+
+@media(max-width:768px){
+
+    .hamburger{
+        display:flex;
+    }
+
+    nav ul{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:var(--white);
+        flex-direction:column;
+        gap:0;
+        display:none;
+        box-shadow:0 10px 20px rgba(0,0,0,.08);
+    }
+
+    nav ul.active{
+        display:flex;
+    }
+
+    nav ul li{
+        width:100%;
+        text-align:center;
+        border-bottom:1px solid var(--border);
+    }
+
+    nav ul li a{
+        display:block;
+        padding:18px;
+    }
+
+    .logo h2{
+        font-size:1.4rem;
+    }
+}

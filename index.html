@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodHub | Online Food Ordering</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/home.css?v=3">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-burger"></i>
+
+            <h2>FoodHub</h2>
+
+        </div>
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput" placeholder="Search restaurants or dishes...">
+
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="restaurants.html">
+                    Restaurants
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    Offers
+                </a>
+            </li>
+
+            <li>
+                <a href="orders.html">
+                    Orders
+                </a>
+            </li>
+
+        </ul>
+
+        <div class="nav-right">
+
+            <button id="theme-btn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+            <a href="cart.html" class="cart-btn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">
+
+                    0
+
+                </span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="badge">
+
+                🚀 India's Fastest Food Delivery
+
+            </span>
+
+            <h1>
+
+                Delicious Food
+
+                Delivered To
+
+                Your Doorstep
+
+            </h1>
+
+            <p>
+
+                Order from thousands of restaurants
+                with lightning fast delivery.
+
+                Fresh food.
+                Best prices.
+                Amazing taste.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="restaurants.html"
+                    class="btn">
+
+                    Order Now
+
+                </a>
+
+                <a href="#featured"
+                    class="btn secondary-btn">
+
+                    Explore
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="assets/images/restaurant_pizza_1784194424657.png"
+                alt="Pizza">
+
+        </div>
+
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section class="categories">
+
+        <h2>
+
+            Popular Categories
+
+        </h2>
+
+        <div class="category-grid">
+
+            <div class="category-card" onclick="window.location.href='restaurants.html?category=Pizza'">
+                🍕
+                <h3>Pizza</h3>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='restaurants.html?category=Burger'">
+                🍔
+                <h3>Burger</h3>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='restaurants.html?category=Chinese'">
+                🍜
+                <h3>Chinese</h3>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='restaurants.html?category=Indian'">
+                🥘
+                <h3>Indian</h3>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='restaurants.html?category=Mexican'">
+                🌮
+                <h3>Mexican</h3>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='restaurants.html?category=Dessert'">
+                🍰
+                <h3>Desserts</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURED RESTAURANTS ================= -->
+
+    <section
+        class="featured"
+        id="featured">
+
+        <h2>
+
+            Featured Restaurants
+
+        </h2>
+
+        <div
+            class="restaurant-grid"
+            id="featured-restaurants">
+                        <!-- Restaurant Card 1 -->
+
+            <div class="restaurant-card">
+
+                <img src="assets/images/restaurant_pizza_1784194424657.png"
+                    alt="Pizza Palace">
+
+                <div class="restaurant-info">
+
+                    <h3>Pizza Palace</h3>
+
+                    <p class="cuisine">
+                        Italian • Pizza
+                    </p>
+
+                    <div class="restaurant-meta">
+
+                        <span>
+                            ⭐ 4.8
+                        </span>
+
+                        <span>
+                            25 mins
+                        </span>
+
+                    </div>
+
+                    <p class="price">
+                        ₹300 for two
+                    </p>
+
+                    <a href="restaurant.html?id=1"
+                        class="btn">
+
+                        View Menu
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Restaurant Card 2 -->
+
+            <div class="restaurant-card">
+
+                <img src="assets/images/restaurant_burger_1784194434400.png"
+                    alt="Burger Hub">
+
+                <div class="restaurant-info">
+
+                    <h3>Burger Hub</h3>
+
+                    <p class="cuisine">
+
+                        Burgers • Fast Food
+
+                    </p>
+
+                    <div class="restaurant-meta">
+
+                        <span>
+                            ⭐ 4.6
+                        </span>
+
+                        <span>
+                            18 mins
+                        </span>
+
+                    </div>
+
+                    <p class="price">
+
+                        ₹250 for two
+
+                    </p>
+
+                    <a href="restaurant.html?id=2"
+                        class="btn">
+
+                        View Menu
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Restaurant Card 3 -->
+
+            <div class="restaurant-card">
+
+                <img src="assets/images/restaurant_indian_1784194489201.png"
+                    alt="Indian Spice">
+
+                <div class="restaurant-info">
+
+                    <h3>
+
+                        Indian Spice
+
+                    </h3>
+
+                    <p class="cuisine">
+
+                        North Indian
+
+                    </p>
+
+                    <div class="restaurant-meta">
+
+                        <span>
+                            ⭐ 4.9
+                        </span>
+
+                        <span>
+                            32 mins
+                        </span>
+
+                    </div>
+
+                    <p class="price">
+
+                        ₹450 for two
+
+                    </p>
+
+                    <a href="restaurant.html?id=3"
+                        class="btn">
+
+                        View Menu
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Restaurant Card 4 -->
+
+            <div class="restaurant-card">
+
+                <img src="assets/images/restaurant_chinese_1784194460615.png"
+                    alt="Chinese Wok">
+
+                <div class="restaurant-info">
+
+                    <h3>
+
+                        Chinese Wok
+
+                    </h3>
+
+                    <p class="cuisine">
+
+                        Chinese
+
+                    </p>
+
+                    <div class="restaurant-meta">
+
+                        <span>
+                            ⭐ 4.7
+                        </span>
+
+                        <span>
+                            28 mins
+                        </span>
+
+                    </div>
+
+                    <p class="price">
+
+                        ₹350 for two
+
+                    </p>
+
+                    <a href="restaurant.html?id=4"
+                        class="btn">
+
+                        View Menu
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= OFFERS ================= -->
+
+    <section class="offers">
+
+        <h2>
+
+            Today's Best Offers
+
+        </h2>
+
+        <div class="offer-container">
+
+            <div class="offer-card">
+
+                <h3>
+
+                    🎉 Flat 50% OFF
+
+                </h3>
+
+                <p>
+
+                    On your first order
+
+                </p>
+
+            </div>
+
+            <div class="offer-card">
+
+                <h3>
+
+                    🚚 Free Delivery
+
+                </h3>
+
+                <p>
+
+                    Above ₹299
+
+                </p>
+
+            </div>
+
+            <div class="offer-card">
+
+                <h3>
+
+                    💳 Extra 20% OFF
+
+                </h3>
+
+                <p>
+
+                    Pay using UPI
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="why-us">
+
+        <h2>
+
+            Why Choose FoodHub?
+
+        </h2>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                ⚡
+
+                <h3>
+
+                    Fast Delivery
+
+                </h3>
+
+                <p>
+
+                    Get your food in under 30 minutes.
+
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                🍴
+
+                <h3>
+
+                    1000+ Restaurants
+
+                </h3>
+
+                <p>
+
+                    Explore cuisines from all over India.
+
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                💯
+
+                <h3>
+
+                    Best Quality
+
+                </h3>
+
+                <p>
+
+                    Fresh ingredients and top-rated restaurants.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- ================= TESTIMONIALS ================= -->
+
+    <section class="testimonials">
+
+        <h2>
+
+            What Our Customers Say
+
+        </h2>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial-card">
+
+                <img
+                    src="https://api.dicebear.com/7.x/avataaars/svg?seed=Priya"
+                    alt="Customer">
+
+                <h3>
+
+                    Priya Sharma
+
+                </h3>
+
+                <div class="stars">
+
+                    ⭐⭐⭐⭐⭐
+
+                </div>
+
+                <p>
+
+                    Amazing food quality and super fast delivery.
+                    FoodHub has become my go-to food delivery app.
+
+                </p>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <img
+                    src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rahul"
+                    alt="Customer">
+
+                <h3>
+
+                    Rahul Verma
+
+                </h3>
+
+                <div class="stars">
+
+                    ⭐⭐⭐⭐⭐
+
+                </div>
+
+                <p>
+
+                    Loved the UI and ordering experience.
+                    Delivery was before the estimated time.
+
+                </p>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <img
+                    src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ananya"
+                    alt="Customer">
+
+                <h3>
+
+                    Ananya Singh
+
+                </h3>
+
+                <div class="stars">
+
+                    ⭐⭐⭐⭐⭐
+
+                </div>
+
+                <p>
+
+                    The discounts and offers are fantastic.
+                    Highly recommended for students.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <div class="newsletter-content">
+
+            <h2>
+
+                Stay Updated
+
+            </h2>
+
+            <p>
+
+                Subscribe to receive the latest offers and discounts.
+
+            </p>
+
+            <form>
+
+                <input
+                    type="email"
+                    placeholder="Enter your email">
+
+                <button
+                    class="btn"
+                    type="submit">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-col">
+
+                <h2>
+
+                    🍔 FoodHub
+
+                </h2>
+
+                <p>
+
+                    Delicious food delivered to your doorstep.
+
+                </p>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Quick Links
+
+                </h3>
+
+                <a href="index.html">
+
+                    Home
+
+                </a>
+
+                <a href="restaurants.html">
+
+                    Restaurants
+
+                </a>
+
+                <a href="cart.html">
+
+                    Cart
+
+                </a>
+
+                <a href="orders.html">
+
+                    Orders
+
+                </a>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>
+
+                    Contact
+
+                </h3>
+
+                <p>
+
+                    support@foodhub.com
+
+                </p>
+
+                <p>
+
+                    +91 9876543210
+
+                </p>
+
+                <div class="social-icons">
+
+                    <i class="fab fa-facebook"></i>
+
+                    <i class="fab fa-instagram"></i>
+
+                    <i class="fab fa-twitter"></i>
+
+                    <i class="fab fa-linkedin"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+
+            © 2026 FoodHub. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/storage.js?v=3"></script>
+
+    <script src="js/search.js?v=3"></script>
+
+    <script src="js/app.js?v=3"></script>
+
+</body>
+
+</html>
